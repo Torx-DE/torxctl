@@ -1,0 +1,13 @@
+[package]
+name = "torx-ctl"
+description = "torxctl: command line client for the Torx compositor control socket"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "torxctl"
+path = "src/main.rs"
+
+[dependencies]
+torx-ipc.workspace = true

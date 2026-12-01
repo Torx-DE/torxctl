@@ -1,0 +1,19 @@
+pkgbase = torxctl-git
+	pkgdesc = Command line control for the Torx Desktop Environment
+	pkgver = 0.1.0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/Torx-DE/torxctl
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	depends = gcc-libs
+	makedepends = git
+	makedepends = cargo
+	provides = torxctl
+	conflicts = torxctl
+	source = torxctl::git+https://github.com/Torx-DE/torxctl.git
+	source = torx-libs::git+https://github.com/Torx-DE/torx-libs.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = torxctl-git
